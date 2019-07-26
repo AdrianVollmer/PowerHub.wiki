@@ -25,7 +25,7 @@ You use the hub on the target machine by pasting the launcher shown in the web a
 
 The most important ones are `List-HubModules` (or `lshm`) and `Load-HubModule` (or `lhm`). The first one shows you all the modules that are available to load, and the second one loads them onto the target. You can either use numbers or a regular expression (case insensitive) to specify which one you want to load. For example: 
 
-* `lhm mimikatz` loads `Invoke-Mimikatz.ps`
+* `lhm mimikatz` loads and imports `Invoke-Mimikatz.ps1`
 * `lhm 1,5,7-9` loads the modules with the number 1, 5, 7, 8 and 9
 
 Of course, you can use these series of commands remotely. It's best to immediately transfer back the results with `PushTo-Hub`. See [Examples](https://github.com/AdrianVollmer/PowerHub/wiki/Examples) for more ideas.
