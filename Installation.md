@@ -1,0 +1,1 @@
+PowerHub does not need to be installed. As for the required python packages, consult the [README](https://github.com/AdrianVollmer/PowerHub/blob/master/README.md).
