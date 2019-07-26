@@ -1,0 +1,6 @@
+* [Home](https://github.com/AdrianVollmer/PowerHub/wiki/Home)
+  * [Motivation](https://github.com/AdrianVollmer/PowerHub/wiki/Motivation)
+  * [Philosophy](https://github.com/AdrianVollmer/PowerHub/wiki/Philosophy)
+* [Installation]()
+* [Usage]()
+  * [Examples](https://github.com/AdrianVollmer/PowerHub/wiki/Examples)
