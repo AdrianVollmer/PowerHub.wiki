@@ -17,7 +17,7 @@ They need to be in their respective directory, though, so `exe` files need
 to be in `modules/exe` (or at least symlinked), and so forth. The `*.ps1`
 files are imported on the target via `[Scriptblock]::Create()`.
 
-A simple interface to install modules is provided for your convenience. A few modules are pre-configured for download, such as PowerSploit, since it is so important. However, it is a [fork](https://github.com/AdrianVollmer/PowerSploit) of PowerSploit (the dev branch!) that I somewhat maintain, since PowerSploit is not maintained anymore and important functions to not work on a current Windows 10.
+A simple interface to install modules is provided for your convenience. A few modules are pre-configured for download, such as PowerSploit, since it is so important. However, it is a [fork](https://github.com/AdrianVollmer/PowerSploit) of PowerSploit (the dev branch!) that I somewhat maintain, since PowerSploit is not maintained anymore and important functions do not work on a current Windows 10.
 
 ## On the target machine
 
