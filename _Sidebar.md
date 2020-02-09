@@ -4,7 +4,7 @@
 * [Installation](Installation)
 * [Usage](Usage)
   * [Hub](https://github.com/AdrianVollmer/PowerHub/wiki/Hub)
-  * [Receiver](https://github.com/AdrianVollmer/PowerHub/wiki/Receiver)
+  * [Loot](https://github.com/AdrianVollmer/PowerHub/wiki/Loot)
   * [Clipboard](https://github.com/AdrianVollmer/PowerHub/wiki/Clipboard)
   * [File Exchange](https://github.com/AdrianVollmer/PowerHub/wiki/FileExchange)
   * [Examples](https://github.com/AdrianVollmer/PowerHub/wiki/Examples)
