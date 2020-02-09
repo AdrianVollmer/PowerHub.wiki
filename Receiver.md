@@ -1,6 +1,6 @@
 # Receiver
 
-*EXPERIMENTAL*
+*EXPERIMENTAL* (I removed it for the time being)
 
 The receiver catches incoming reverse shells and lists them here. Each shell
 receives a random ID consisting of an eight digit hex string. You can
