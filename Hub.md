@@ -19,6 +19,8 @@ files are imported on the target via `[Scriptblock]::Create()`.
 
 A simple interface to install modules is provided for your convenience. A few modules are pre-configured for download, such as PowerSploit, since it is so important. However, it is a [fork](https://github.com/AdrianVollmer/PowerSploit) of PowerSploit (the dev branch!) that I somewhat maintain, since PowerSploit is not maintained anymore and important functions do not work on a current Windows 10.
 
+Sometimes, escaping characters can be quite cumbersome, so if you want to execute more sophisticated commands, you have the option to add your snippet to the clipboard and use `c=<id>` GET parameter to execute one of the clipboard entries right after loading the PowerShell script.
+
 ## On the target machine
 
 You use the hub on the target machine by pasting the launcher shown in the web application in a PowerShell. `Help-PowerHub` will show you the commands that are now available to you together with their short aliases. `Get-Help <cmd>` should show you how to use each of those commands.
