@@ -4,7 +4,7 @@ You can create the file `profile.ps1` in `$XDG_DATA_HOME/powerhub/` which will b
 # Make powershell tab completion behave more like bash
 try {Set-PSReadlineKeyHandler -Key Tab -Function Complete} catch {}
 
-# Put some commands that pretty much always run in one function
+# Put some commands that I pretty much always want to run in one function
 function Run-Init {
     Param(
         [parameter(Mandatory=$False)]
