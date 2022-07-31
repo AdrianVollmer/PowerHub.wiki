@@ -1,4 +1,4 @@
-You can create the file `profile.ps1` in `$XDG_DATA_HOME/powerhub/` which will automatically be executed when loading PowerHub on the Windows machine. This is my `profile.ps1`:
+You can create the file `profile.ps1` in `$XDG_DATA_HOME/powerhub/` which will be automatically executed when loading PowerHub on the Windows machine. This is my `profile.ps1`:
 
 ```powershell
 # Make powershell tab completion behave more like bash
