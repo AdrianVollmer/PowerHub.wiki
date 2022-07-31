@@ -7,4 +7,5 @@
   * [Loot](https://github.com/AdrianVollmer/PowerHub/wiki/Loot)
   * [Clipboard](https://github.com/AdrianVollmer/PowerHub/wiki/Clipboard)
   * [File Exchange](https://github.com/AdrianVollmer/PowerHub/wiki/FileExchange)
+  * [profile.ps1](https://github.com/AdrianVollmer/PowerHub/wiki/profile.ps1)
   * [Examples](https://github.com/AdrianVollmer/PowerHub/wiki/Examples)
